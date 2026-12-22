@@ -1,0 +1,11 @@
+:root { color-scheme: light dark; --accent: #1f6f78; }
+body { font-family: system-ui, sans-serif; margin: 0; padding: 2rem 1rem; }
+main { max-width: 28rem; margin: auto; }
+form, li { display: flex; gap: .5rem; align-items: center; }
+input:not([type]) { flex: 1; min-width: 0; padding: .6rem; font: inherit; }
+button { padding: .6rem .9rem; font: inherit; cursor: pointer; }
+form button { background: var(--accent); color: white; border: 0; border-radius: 4px; }
+ul { list-style: none; padding: 0; }
+li { padding: .6rem 0; border-bottom: 1px solid #8886; }
+li label { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+li input:checked + span { text-decoration: line-through; opacity: .6; }
